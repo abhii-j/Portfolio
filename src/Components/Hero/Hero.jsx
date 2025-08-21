@@ -1,6 +1,7 @@
 import React from 'react'
 import './Hero.css'
 import profile_img from '../../assets/profile_img.svg'
+import resume from '../../PDF/abhishek_jadhav.pdf'
 
 const Hero = () => {
   return (
@@ -10,7 +11,7 @@ const Hero = () => {
       <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorum ipsam rerum rem dolore possimus. Del</p>
       <div className="hero-action">
           <div className="hero-connect">Connect With Me</div>
-          <div className="hero-resume">My Resume</div>
+          <div className="hero-resume"><a href={resume} download="">My Resume</a></div>
       </div>
     </div>
   )
