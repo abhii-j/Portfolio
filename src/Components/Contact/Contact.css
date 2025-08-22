@@ -1,0 +1,120 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  margin: 20px 130px;
+}
+.contact .contact-title {
+  position: relative;
+}
+.contact .contact-title h1 {
+  padding: 0px 20px;
+  font-size: 60px;
+  font-weight: 600;
+}
+.contact .contact-title img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+  height: 60px;
+}
+.contact .contact-section {
+  display: flex;
+  gap: 130px;
+}
+.contact .contact-section .contact-left h1 {
+  font-size: 50px;
+  font-weight: 700;
+  background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+.contact .contact-section .contact-left P {
+  max-width: 530px;
+  color: #d8d8d8;
+  font-size: 18px;
+  line-height: 25px;
+}
+.contact .contact-section .contact-left .contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 20px;
+  color: #d8d8d8;
+  margin-top: 20px;
+}
+.contact .contact-section .contact-left .contact-details .contact-detail {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.contact .contact-section .contact-left .contact-details .contact-detail img {
+  height: 20px;
+}
+.contact .contact-section .contact-left .contact-details .contact-detail p {
+  font-size: 15px;
+  font-weight: 400;
+}
+.contact .contact-section .contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact .contact-section .contact-right label {
+  font-size: 18px;
+  color: #d8d8d8;
+  font-weight: 500;
+}
+.contact .contact-section .contact-right input {
+  width: 500px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: #1e1e1e;
+  color: white;
+  font-size: 16px;
+  font-family: "outfit";
+}
+.contact .contact-section .contact-right textarea {
+  width: 500px;
+  height: 150px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: #1e1e1e;
+  color: white;
+  font-size: 16px;
+  font-family: "outfit";
+  resize: none;
+}
+.contact .contact-section .contact-right input:hover {
+  box-shadow: 0 0 10px #b923e1;
+  transition: 0.3s;
+}
+.contact .contact-section .contact-right textarea:hover {
+  box-shadow: 0 0 10px #b923e1;
+  transition: 0.3s;
+}
+.contact .contact-section .contact-right button {
+  width: 200px;
+  padding: 15px 20px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.6s;
+}
+.contact .contact-section .contact-right button:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}/*# sourceMappingURL=Contact.css.map */

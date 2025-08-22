@@ -1,0 +1,65 @@
+.mywork {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  margin: 20px 130px;
+
+  .mywork-title {
+    position: relative;
+
+    h1 {
+      padding: 0px 20px;
+      font-size: 60px;
+      font-weight: 600;
+    }
+    img {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      z-index: -1;
+      height: 60px;
+    }
+  }
+
+  .mywork-container {
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     gap:30px;
+
+     img{
+          box-sizing: border-box;
+          width: 350px;
+          // height: 270px;
+          transition: 0.3s;
+          cursor: pointer;
+     }
+
+     img:hover{
+          transform: scale(1.10);
+          border: 3px solid #ff00ff;
+          transition: 0.3s;
+          border-radius: 10px;
+     }
+  }
+
+  .mywork-showmore{
+     display: flex;
+     gap: 15px;
+     border-radius: 50px;
+     border: 1px solid white;
+     padding: 20px 50px;
+     font-size: 18px;
+     font-weight: 500;
+     margin-bottom: 50px;
+     transition: 0.6s;
+     cursor: pointer;
+  }
+
+  .mywork-showmore:hover{
+     gap:25px;
+     transition: 0.3s;
+     color: #ff00ff;
+}
+}
