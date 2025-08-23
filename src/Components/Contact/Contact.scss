@@ -1,35 +1,38 @@
+// 
+
 .contact {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 50px;
-  margin: 20px 130px;
+  gap: 2.6vw;
+  margin: 1.04vh 6.77vw;
 
   .contact-title {
     position: relative;
 
     h1 {
-      padding: 0px 20px;
-      font-size: 60px;
+      padding: 0 1.04vw;
+      font-size: 3.13vw;
       font-weight: 600;
     }
+
     img {
       position: absolute;
       bottom: 0;
       right: 0;
       z-index: -1;
-      height: 60px;
+      height: 5.56vh;
     }
   }
 
   .contact-section {
     display: flex;
-    gap: 130px;
+    gap: 6.77vw;
 
     .contact-left {
       h1 {
-        font-size: 50px;
+        font-size: 2.6vw;
         font-weight: 700;
         background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
         background-clip: text;
@@ -37,100 +40,104 @@
         -webkit-background-clip: text;
       }
 
-      P {
-        max-width: 530px;
+      p {
+        max-width: 27.6vw;
         color: #d8d8d8;
-        font-size: 18px;
-        line-height: 25px;
+        font-size: 0.94vw;
+        line-height: 1.3vw;
       }
 
       .contact-details {
         display: flex;
         flex-direction: column;
-        gap: 20px;
-        font-size: 20px;
+        gap: 1.04vh;
+        font-size: 1.04vw;
         color: #d8d8d8;
-        margin-top: 20px;
+        margin-top: 1.04vh;
 
         .contact-detail {
           display: flex;
-          gap: 20px;
+          gap: 1.04vh;
           align-items: center;
 
           img {
-            height: 20px;
+            height: 1.04vh;
           }
 
           p {
-            font-size: 15px;
+            font-size: 0.78vw;
             font-weight: 400;
           }
         }
       }
     }
+
     .contact-right {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 0.52vh;
 
       label {
-        font-size: 18px;
+        font-size: 0.94vw;
         color: #d8d8d8;
         font-weight: 500;
       }
+
       input {
-        width: 500px;
-        padding: 15px 20px;
-        border-radius: 10px;
-        border: none;
-        outline: none;
+        width: 26.04vw;
+        padding: 0.78vh 1.04vw;
         background-color: #1e1e1e;
         color: white;
-        font-size: 16px;
+        font-size: 0.83vw;
         font-family: "outfit";
-      }
-      textarea {
-        width: 500px;
-        height: 150px;
-        padding: 15px 20px;
-        border-radius: 10px;
         border: none;
         outline: none;
+      }
+
+      textarea {
+        width: 26.04vw;
+        height: 13.89vh;
+        padding: 0.78vh 1.04vw;
         background-color: #1e1e1e;
         color: white;
-        font-size: 16px;
+        font-size: 0.83vw;
         font-family: "outfit";
         resize: none;
+        border: none;
+        outline: none;
       }
 
-      input:hover{
-          box-shadow: 0 0 10px #b923e1;
-          transition: 0.3s;
+      input:hover {
+        box-shadow: 0 0 0.52vw #b923e1;
+        transition: 0.3s;
       }
 
-      textarea:hover{
-          box-shadow: 0 0 10px #b923e1;
-          transition: 0.3s;
+      textarea:hover {
+        box-shadow: 0 0 0.52vw #b923e1;
+        transition: 0.3s;
       }
 
-      button{
-            width: 200px;
-            padding: 15px 20px;
-            border-radius: 50px;
-            border: none;
-            background:linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
-            color: white;
-            font-size: 18px;
-            font-weight: 500;
-            margin-top: 10px;
-            cursor: pointer;
-            transition: 0.6s; 
+      button {
+        width: 10.42vw;
+        padding: 0.78vh 1.04vw;
+        background: linear-gradient(267deg, #da7c25 0.36%, #b923e1 102.06%);
+        color: white;
+        font-size: 0.94vw;
+        font-weight: 500;
+        margin-top: 0.52vh;
+        cursor: pointer;
+        transition: 0.6s;
+        border: none;
+        border-radius: 50px;
       }
-      button:hover{
-          transform: scale(1.1);
-          //   letter-spacing: 2px;
-            transition: 0.3s;
+
+      button:hover {
+        transform: scale(1.1);
+        transition: 0.3s;
+      }
     }
-}
   }
 }
+
+
+

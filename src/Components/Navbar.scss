@@ -4,12 +4,20 @@
      justify-content: space-between;
      margin: 20px 130px;
 
+     .nav-mob-open{
+          display: none;
+     }
+
      .nav-menu{
           display: flex;
           list-style: none;
           gap: 30px;
           align-items: center;
           font-size: 18px;
+
+          .nav-mob-close{
+               display: none;
+          }
      }
      .connect{
           padding: 15px 35px;
@@ -25,9 +33,47 @@
 }
 }
 
-.d{
-     display: block;
-     justify-content: center;
-     align-items: center;
-     // this code change by annujagit 
+
+.anchor-link {
+  text-decoration: none;
+  color: white;
+}
+
+
+@media (max-width:768px) {
+     .navbar{
+          margin: 20px 50px;
+     }
+     .connect{
+        
+       display: none;
+     }
+
+     .nav-mob-open{
+          position: fixed;
+          display: block;
+          right: 30px;
+     }
+
+     .nav-mob-close{
+          display: block;
+          position: relative;
+          top: 30px;
+          left: 290px;
+          width: 30px;
+     }
+
+     .nav-menu{
+          position: fixed;
+          flex-direction: column;
+          align-items: center;
+          top: 0;
+          gap: 30px;
+          background-color: #1f0016;
+          width: 350px;
+          height: 100%;
+          z-index: 2;
+          transition: right 0.5s;
+          right: -350px;
+     }
 }
